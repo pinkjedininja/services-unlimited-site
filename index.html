@@ -48,9 +48,13 @@ nav a:hover{text-decoration:underline}
 .cols li{padding:12px 0;border-top:1px solid var(--line)}
 .note{margin-top:28px;font-size:15px;max-width:60em}
 .founder{background:var(--deep);color:#fff}
-.founder .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
-.founder .logo{width:clamp(130px,22vw,250px);height:auto}
-.founder div div{display:grid;gap:16px;max-width:42em}
+.founder .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+.founder img{display:block;width:100%;height:auto;border-radius:20px}
+.bio{display:grid;gap:16px;max-width:42em}
+.who{color:#d5ebe5}
+.who b{display:block;font-size:22px;color:#fff}
+blockquote{margin:8px 0 0;font-size:clamp(21px,2.6vw,27px);line-height:1.3;font-weight:600;color:#ffb39c}
+cite{display:block;margin-top:8px;font-size:16px;font-style:normal;font-weight:500;color:#d5ebe5}
 .priv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px;margin-top:28px}
 .priv h3{margin-bottom:6px}
 .contact{background:var(--coral);color:#2b0d06}
@@ -66,7 +70,7 @@ button{justify-self:start;min-height:48px;padding:0 24px;border:0;border-radius:
 input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #0d4a4b;outline-offset:2px}
 .contact .hint{font-size:15px}
 footer{background:var(--deep);color:#d5ebe5;padding:24px max(5vw,20px);font-size:15px}
-@media(max-width:640px){.split,.founder .in{grid-template-columns:minmax(0,1fr)}.split{gap:0}.lead{padding:20px 0 24px}.pic svg{max-width:330px}nav b{width:100%}}
+@media(max-width:640px){.split,.founder .in{grid-template-columns:minmax(0,1fr)}.split{gap:0}.lead{padding:20px 0 24px}.pic svg{max-width:330px}nav b{width:100%}.founder img{max-width:340px}}
 </style>
 </head>
 <body>
@@ -128,11 +132,14 @@ footer{background:var(--deep);color:#d5ebe5;padding:24px max(5vw,20px);font-size
 <p class="note">Raven Guard is not yet available to download. No app can stop every scam, and it does not replace emergency services.</p>
 </div></section>
 <section class="band founder" id="founder"><div class="in">
-<svg class="logo" width="250" height="281" viewBox="0 0 64 72" aria-hidden="true"><clipPath id="b"><path d="M32 2L60 12V34C60 52 48 64 32 70C16 64 4 52 4 34V12Z"/></clipPath><path d="M32 2L60 12V34C60 52 48 64 32 70C16 64 4 52 4 34V12Z" fill="#ff8a70"/><g clip-path="url(#b)"><path d="M4 72C6 46 10 17 30 16C38 15.6 42 19 43.5 23.5L57 30.5C51 33.5 46 34 42.5 33.5C44 46 40 60 34 72Z" fill="#0b2f31"/><path d="M4 72C10 58 20 48 31 43C30 56 25 66 20 72Z" fill="#ff8a70" opacity=".28"/></g><circle cx="35" cy="24.5" r="2.3" fill="#fff"/></svg>
-<div><div><h2>Why I’m building Raven Guard</h2>
-<p>I’m Nicole, the founder of Services Unlimited LLC. Raven Guard started close to home, after scammers targeted an older member of my own family.</p>
-<p>I wanted something that would step in quietly, without making the person I love feel watched or less capable. So I began building it myself, and I test it on a real phone with real calls.</p>
-<p>Other families are facing the same thing. My goal is to make this protection accessible to them too, including people who aren’t comfortable with technology.</p></div></div>
+<img src="B6EFE5C9-F4B3-4C3D-9942-645C1BB095E2.png" width="1254" height="1254" loading="lazy" alt="Nicole Selvage, founder of Raven Guard and Services Unlimited LLC">
+<div class="bio"><h2>Meet the Founder</h2>
+<p class="who"><b>Nicole Selvage</b>Founder &amp; Developer | Raven Guard<br>Founder | Services Unlimited LLC</p>
+<p>Raven Guard was born from a deeply personal experience witnessing the devastating impact of digital exploitation on a family member living with cognitive decline.</p>
+<p>Recognizing a gap in existing digital safety solutions, Nicole founded Raven Guard to develop accessible, preventative technology that helps protect vulnerable individuals while preserving their dignity, autonomy and independence.</p>
+<p>As an independent developer and entrepreneur, Nicole leads Raven Guard’s product vision, design, development and prototype testing. Her approach combines real-world caregiving experiences with technology-driven problem-solving.</p>
+<p>Nicole is seeking to collaborate with caregivers, senior living communities, researchers and industry professionals to establish Raven Guard as a trusted digital safety solution for aging and cognitively vulnerable populations.</p>
+<blockquote>“I believe technology should protect independence, not take it away.”<cite>— Nicole Selvage, Founder</cite></blockquote></div>
 </div></section>
 <section class="band" id="privacy"><div class="in">
 <h2>Privacy and consent come first</h2>
