@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Services Unlimited LLC</title>
 <meta name="description" content="Services Unlimited LLC is a Virginia company developing Raven Guard, an Android app that helps protect older adults from phone scams.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 72'%3E%3CclipPath id='k'%3E%3Cpath d='M32 2L60 12V34C60 52 48 64 32 70C16 64 4 52 4 34V12Z'/%3E%3C/clipPath%3E%3Cpath d='M32 2L60 12V34C60 52 48 64 32 70C16 64 4 52 4 34V12Z' fill='%23ff8a70'/%3E%3Cpath clip-path='url(%23k)' d='M4 72C6 46 10 17 30 16C38 15.6 42 19 43.5 23.5L57 30.5C51 33.5 46 34 42.5 33.5C44 46 40 60 34 72Z' fill='%230b2f31'/%3E%3Ccircle cx='35' cy='24.5' r='2.3' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0b2426);--ink:light-dark(#10302f,#eaf4f1);--soft:light-dark(#dcefe9,#12383a);--deep:#0d4a4b;--coral:#ff8a70;--line:light-dark(#b9d6ce,#2b5556)}
@@ -22,7 +23,10 @@ a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 .hero{background:var(--deep);color:#fff;padding-top:0;padding-bottom:0;overflow:hidden}
 nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding:16px 0}
-nav b{margin-right:auto;font-size:18px}
+nav b{margin-right:auto;font-size:20px}
+.brand{display:flex;align-items:center;gap:12px;line-height:1.15}
+.brand small{display:block;font-size:14px;font-weight:500;color:#d5ebe5}
+.logo{flex:none;display:block}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
 nav a:hover{text-decoration:underline}
 .split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
@@ -32,31 +36,47 @@ nav a:hover{text-decoration:underline}
 .pic{align-self:end}
 .pic svg{display:block;width:100%;max-width:440px;margin:auto}
 .pic text{font-family:Figtree,system-ui,sans-serif}
+.why{background:var(--soft)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 40px;margin:28px 0}
+.nums b{display:block;font-size:clamp(34px,3.9vw,44px);white-space:nowrap;line-height:1.1;letter-spacing:-.02em}
 .about{display:grid;gap:36px}
 .about>div:first-child{display:grid;gap:14px;max-width:44em}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 40px}
 .three div{border-top:2px solid var(--line);padding-top:16px;display:grid;gap:6px;align-content:start}
-.prog{background:var(--soft)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px 56px;margin-top:28px}
 .cols ul{list-style:none;margin:12px 0 0;padding:0}
 .cols li{padding:12px 0;border-top:1px solid var(--line)}
 .note{margin-top:28px;font-size:15px;max-width:60em}
+.founder{background:var(--deep);color:#fff}
+.founder .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.founder .logo{width:clamp(130px,22vw,250px);height:auto}
+.founder div div{display:grid;gap:16px;max-width:42em}
+.priv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px;margin-top:28px}
+.priv h3{margin-bottom:6px}
 .contact{background:var(--coral);color:#2b0d06}
 .contact .in{display:grid;gap:14px}
 .contact p{max-width:40em;font-size:19px}
-.mail{font-size:clamp(20px,3.4vw,30px)!important;font-weight:700;overflow-wrap:anywhere}
+.mail{font-size:clamp(18px,2.1vw,24px)!important;font-weight:700;overflow-wrap:anywhere}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px 64px!important;align-items:start}
+.two>div{display:grid;gap:14px}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:2px solid #2b0d06;border-radius:10px;background:#fff;color:#10302f;font-family:inherit;font-size:17px;font-weight:400;line-height:1.4}
+button{justify-self:start;min-height:48px;padding:0 24px;border:0;border-radius:24px;background:var(--deep);color:#fff;font:700 17px Figtree,system-ui,sans-serif;cursor:pointer}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #0d4a4b;outline-offset:2px}
+.contact .hint{font-size:15px}
 footer{background:var(--deep);color:#d5ebe5;padding:24px max(5vw,20px);font-size:15px}
-@media(max-width:640px){.split{grid-template-columns:minmax(0,1fr);gap:0}.lead{padding:20px 0 24px}.pic svg{max-width:330px}nav b{width:100%}}
+@media(max-width:640px){.split,.founder .in{grid-template-columns:minmax(0,1fr)}.split{gap:0}.lead{padding:20px 0 24px}.pic svg{max-width:330px}nav b{width:100%}}
 </style>
 </head>
 <body>
 <header class="hero band"><div class="in">
-<nav aria-label="Main"><b>Services Unlimited LLC</b><a href="#raven-guard">Raven Guard</a><a href="#progress">Progress</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><b class="brand"><svg class="logo" width="38" height="43" viewBox="0 0 64 72" aria-hidden="true"><clipPath id="a"><path d="M32 2L60 12V34C60 52 48 64 32 70C16 64 4 52 4 34V12Z"/></clipPath><path d="M32 2L60 12V34C60 52 48 64 32 70C16 64 4 52 4 34V12Z" fill="#ff8a70"/><g clip-path="url(#a)"><path d="M4 72C6 46 10 17 30 16C38 15.6 42 19 43.5 23.5L57 30.5C51 33.5 46 34 42.5 33.5C44 46 40 60 34 72Z" fill="#0b2f31"/><path d="M4 72C10 58 20 48 31 43C30 56 25 66 20 72Z" fill="#ff8a70" opacity=".28"/></g><circle cx="35" cy="24.5" r="2.3" fill="#fff"/></svg><span>Raven Guard<small>by Services Unlimited LLC</small></span></b><a href="#why">Why it matters</a><a href="#progress">Progress</a><a href="#founder">Founder</a><a href="#privacy">Privacy</a><a href="#partner">Partner</a></nav>
 <div class="split">
 <div class="lead">
 <h1>Helping protect older adults from phone scams</h1>
 <p>Services Unlimited LLC is a Virginia company. Our current project is Raven Guard, an Android app that watches for risky calls and apps, and quietly lets a trusted caregiver know.</p>
-<a class="btn" href="#contact">Get in touch</a>
+<a class="btn" href="#partner">Ask about a pilot</a>
 </div>
 <div class="pic">
 <svg viewBox="0 0 440 460" role="img" aria-label="Illustration of a phone showing calm Raven Guard messages">
@@ -81,6 +101,16 @@ footer{background:var(--deep);color:#d5ebe5;padding:24px max(5vw,20px);font-size
 </g></svg>
 </div></div></div></header>
 <main>
+<section class="band why" id="why"><div class="in">
+<h2>Older Americans reported $7.7 billion in losses to the FBI in 2025</h2>
+<div class="nums">
+<div><b>+59%</b>rise in losses reported to the FBI by people 60 and over, compared with 2024</div>
+<div><b>201,266</b>complaints from people 60 and over, up 37% in a year</div>
+<div><b>$220.9 million</b>in losses reported by Virginians 60 and over</div>
+</div>
+<p>Separately, the FTC says fraud losses reported by older adults grew from about $600 million in 2020 to about $3 billion in 2025.</p>
+<p class="note">Sources: <a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf">FBI Internet Crime Report 2025</a>, pages 44, 49 and 50, and the <a href="https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults">FTC, October 19, 2026</a>. The figures cover many kinds of fraud, not only phone scams, and count only what people reported. The two agencies count separately, so their totals should not be added together.</p>
+</div></section>
 <section class="band" id="raven-guard"><div class="in about">
 <div><h2>Raven Guard brings safety without taking away independence</h2>
 <p>Scammers rely on pressure and conversation. Raven Guard is designed to step in earlier, with calm messages and very little for the person using the phone to learn.</p></div>
@@ -97,12 +127,47 @@ footer{background:var(--deep);color:#d5ebe5;padding:24px max(5vw,20px);font-size
 </div>
 <p class="note">Raven Guard is not yet available to download. No app can stop every scam, and it does not replace emergency services.</p>
 </div></section>
-<section class="band contact" id="contact"><div class="in">
-<h2>Talk with us about Raven Guard</h2>
-<p>We’d like to hear from families, caregivers, senior organizations and funders.</p>
-<p class="mail"><a href="mailto:nicole@servicesunlimitedllc.com">nicole@servicesunlimitedllc.com</a></p>
+<section class="band founder" id="founder"><div class="in">
+<svg class="logo" width="250" height="281" viewBox="0 0 64 72" aria-hidden="true"><clipPath id="b"><path d="M32 2L60 12V34C60 52 48 64 32 70C16 64 4 52 4 34V12Z"/></clipPath><path d="M32 2L60 12V34C60 52 48 64 32 70C16 64 4 52 4 34V12Z" fill="#ff8a70"/><g clip-path="url(#b)"><path d="M4 72C6 46 10 17 30 16C38 15.6 42 19 43.5 23.5L57 30.5C51 33.5 46 34 42.5 33.5C44 46 40 60 34 72Z" fill="#0b2f31"/><path d="M4 72C10 58 20 48 31 43C30 56 25 66 20 72Z" fill="#ff8a70" opacity=".28"/></g><circle cx="35" cy="24.5" r="2.3" fill="#fff"/></svg>
+<div><div><h2>Why I’m building Raven Guard</h2>
+<p>I’m Nicole, the founder of Services Unlimited LLC. Raven Guard started close to home, after scammers targeted an older member of my own family.</p>
+<p>I wanted something that would step in quietly, without making the person I love feel watched or less capable. So I began building it myself, and I test it on a real phone with real calls.</p>
+<p>Other families are facing the same thing. My goal is to make this protection accessible to them too, including people who aren’t comfortable with technology.</p></div></div>
+</div></section>
+<section class="band" id="privacy"><div class="in">
+<h2>Privacy and consent come first</h2>
+<div class="priv">
+<div><h3>Clear consent</h3><p>The person using the phone should know what Raven Guard does and who gets alerts. We explain it in plain words at setup, and it can be read again at any time.</p></div>
+<div><h3>Limited access</h3><p>The app check is designed to watch only apps it is holding. It is not designed to read banking apps or what is on the screen.</p></div>
+<div><h3>What a caregiver gets</h3><p>In the current prototype, the chosen caregiver gets a text with the name of a new app and the result of its check.</p></div>
+<div><h3>Where information goes</h3><p>Call decisions are saved on the protected phone. An optional malware lookup, off unless it is set up, uses the outside service VirusTotal.</p></div>
+<div><h3>Before any pilot</h3><p>Every participant will get written details of what is collected, who can see it and how to leave. No one will be enrolled without agreeing.</p></div>
+<div><h3>This website</h3><p>We don’t use advertising or analytics trackers here. The page loads its lettering from Google Fonts, and our host may keep standard visitor logs.</p></div>
+</div></div></section>
+<section class="band contact" id="partner"><div class="in two">
+<div><h2>Become a pilot partner</h2>
+<p>We’d like to hear from families, caregivers, senior organizations and funders. The pilot has not started, and asking doesn’t commit you to anything.</p>
+<p class="mail"><a href="mailto:nicole@servicesunlimitedllc.com">nicole@servicesunlimitedllc.com</a></p></div>
+<form id="inquiry">
+<label for="f-name">Your name<input id="f-name" required autocomplete="name"></label>
+<label for="f-org">Organization (optional)<input id="f-org" autocomplete="organization"></label>
+<label for="f-role">I am a<select id="f-role"><option>Family member or caregiver</option><option>Senior organization</option><option>Community or public agency</option><option>Funder</option><option>Other</option></select></label>
+<label for="f-msg">How would you like to be involved?<textarea id="f-msg" rows="4" required></textarea></label>
+<p class="hint">Please leave out medical, financial and account details.</p>
+<button>Write my email</button>
+<p class="hint" id="f-out" role="status">This opens your email app with the message filled in. Nothing is sent until you press send.</p>
+</form>
 </div></section>
 </main>
 <footer><div class="in">© 2026 Services Unlimited LLC, Virginia</div></footer>
+<script>
+document.getElementById('inquiry').addEventListener('submit',e=>{
+e.preventDefault();
+const v=i=>document.getElementById(i).value.trim();
+const body='Name: '+v('f-name')+'\nOrganization: '+(v('f-org')||'Not given')+'\nI am a: '+v('f-role')+'\n\n'+v('f-msg');
+location.href='mailto:nicole@servicesunlimitedllc.com?subject='+encodeURIComponent('Raven Guard pilot inquiry')+'&body='+encodeURIComponent(body);
+document.getElementById('f-out').textContent='If your email app didn’t open, write to nicole@servicesunlimitedllc.com.';
+});
+</script>
 </body>
 </html>
